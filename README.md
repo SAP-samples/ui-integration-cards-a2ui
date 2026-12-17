@@ -142,4 +142,6 @@ If you wish to contribute code, offer fixes or improvements, please send a pull 
 
 ## License
 
+[![REUSE status](https://api.reuse.software/badge/github.com/SAP-samples/ui-integration-cards-a2ui)](https://api.reuse.software/info/github.com/SAP-samples/ui-integration-cards-a2ui)
+
 Copyright 2026 SAP SE or an SAP affiliate company and ui-integration-cards-a2ui contributors. Please see our [LICENSE](LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available [via the REUSE tool](https://api.reuse.software/info/github.com/SAP-samples/ui-integration-cards-a2ui).
